@@ -24,7 +24,7 @@ jobs:
       - name: List output files
         run: find out/ -print
 
-      - name: Deploy on "18pourcent.studio"
+      - name: Deploy on "notes.tekh.studio"
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
           server: ${{ secrets.SERVER }}
